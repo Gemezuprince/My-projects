@@ -1,0 +1,346 @@
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap');
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#fbf5ed;
+  color:#2b211c;
+  font-family:'Inter', sans-serif;
+  line-height:1.7;
+}
+
+
+/* HEADER */
+header{
+  height:70px;
+  padding:0 8%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid #e8ddd2;
+  background:#fbf5ed;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1{
+  font-family:"DM Serif Display",serif;
+  font-size:20px;
+}
+
+.nav-list{
+  list-style:none;
+  display:flex;
+  gap:30px;
+}
+
+.nav-list a{
+  text-decoration:none;
+  color:#7a6c60;
+  font-size:13px;
+}
+
+/* HERO */
+
+.hero{
+  padding:90px 8%;
+  min-height:520px;
+  border-bottom:1px solid #e8ddd2;
+}
+
+
+.hero-stat{
+  display:inline-block;
+  background:#d86b2d;
+  color:white;
+  font-size:10px;
+  padding:5px 14px;
+  border-radius:20px;
+  letter-spacing:1px;
+}
+
+
+.hero-heading{
+  font-family:"DM Serif Display",serif;
+  font-size:55px;
+  line-height:1.15;
+  max-width:600px;
+  margin:25px 0;
+}
+
+
+.hero p{
+  max-width:560px;
+  color:#786b61;
+  font-size:14px;
+}
+
+
+.hero-btn{
+  margin-top:20px;
+  padding:14px 25px;
+  border-radius:10px;
+  border:none;
+  background:#d86b2d;
+  color:white;
+  cursor:pointer;
+}
+
+
+.secondary{
+  background:transparent;
+  color:#4b4038;
+  border:1px solid #ddd0c5;
+}
+
+/* ALL SECTIONS */
+
+section{
+  padding:70px 8%;
+  border-bottom:1px solid #e8ddd2;
+}
+
+
+section h2{
+  font-size:12px;
+  text-transform:uppercase;
+  color:#b37a57;
+  letter-spacing:1px;
+}
+
+section h1{
+  font-family:"DM Serif Display",serif;
+  font-size:35px;
+  margin:10px 0 25px;
+}
+
+
+/* ABOUT */
+
+#about p{
+  color:#75685e;
+  max-width:600px;
+}
+
+.about-tech{
+  margin-top:30px;
+}
+
+
+.about-tech h3{
+  font-size:14px;
+}
+
+.tech-list{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:15px;
+}
+
+.tech-list li{
+  background:#fffaf4;
+  border:1px solid #eaded3;
+  padding:5px 12px;
+  border-radius:8px;
+  font-size:12px;
+}
+
+/* PROJECT SECTION */
+
+.project-container{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+
+}
+.project-card{
+  
+background:#fff;
+border:1px solid #eaded3;
+border-radius:15px;
+padding:25px;
+min-height:260px;
+transition:0.3s;
+
+}
+
+
+.project-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+
+
+.project-card h3{
+
+font-family:"DM Serif Display",serif;
+font-size:22px;
+margin-bottom:10px;
+
+}
+
+
+.project-card p{
+
+font-size:14px;
+color:#75685e;
+margin-bottom:20px;
+
+}
+
+
+
+/* Technologies list */
+
+.flex-grid ul{
+
+list-style:none;
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+
+}
+
+
+.flex-grid li{
+
+background:#fbf5ed;
+border:1px solid #eaded3;
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+
+}
+
+/* Buttons */
+
+.bg-color button,
+.project-card button{
+
+border:none;
+background:#d86b2d;
+color:white;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+margin:5px;
+
+}
+
+
+#display{
+
+font-size:45px;
+font-weight:bold;
+margin:15px;
+
+}
+
+
+.pop{
+
+transform:scale(1.02);
+
+}
+
+/* Responsive */
+
+@media(max-width:750px){
+
+.project-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+
+/* CONTACT */
+
+form{
+ background:white;
+ padding:28px;
+ border:1px solid #eaded3;
+ border-radius:12px;
+}
+
+
+label{
+ font-size:12px;
+}
+
+
+input,
+textarea{
+ width:100%;
+ padding:12px;
+ border-radius:8px;
+ border:1px solid #dfd1c5;
+ background:#fffaf4;
+ margin-top:5px;
+}
+
+
+form button{
+ margin-top:15px;
+ padding:13px 25px;
+ border:none;
+ background:#d86b2d;
+ color:white;
+ border-radius:8px;
+}
+
+
+
+/* FOOTER */
+
+footer{
+ padding:25px;
+ text-align:center;
+ color:#806f62;
+ font-size:13px;
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:750px){
+
+header{
+ flex-direction:column;
+ height:auto;
+ padding:20px;
+ gap:15px;
+}
+
+
+.hero-heading{
+ font-size:38px;
+}
+
+
+#projects>div{
+ grid-template-columns:1fr;
+}
+
+
+.nav-list{
+ gap:15px;
+}
+
+}

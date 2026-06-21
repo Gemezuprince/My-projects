@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eminent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<h1>Eminent Tech</h1>
+<nav class="nav">
+<ul class="nav-list">
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+            
+<section class="hero">
+<h2 class="hero-stat">Open to Work</h2>
+<h1 class="hero-heading">Transforming Vision into Reality</h1>
+<p>Hi, I'm a beginner web developer learning HTML, CSS & JavaScript. This is my first Website. You're welcome!</p>
+              
+<div>
+<button class="hero-btn">See my project</button>
+<button class="hero-btn secondary">Get in touch</button>
+</div>
+</section>
+              
+<section id="about">
+<h2>About me</h2>
+<h1>A little about myself</h1>
+<p>I'm a young believer in Christ <br>passionate about tech and building real-world projects to enhance better academic, social and economic development. </p>
+<p>When l'm not coding, I enjoy reading and listening to gospel music!</p>
+                  
+<div class="about-tech">
+<h3>Technologies I'm learning</h3>
+<ul class="tech-list">
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript</li>
+<li>Git & GitHub</li>
+<li>VS Code</li>
+<li>Responsive design</li>
+<li>Vercel</li>
+</ul>
+</div>
+</section>
+    
+<section id="projects">
+<h2 class="sec-head2">Works</h2>
+<h1>My Projects</h1>
+
+<div class="project-container">
+<div class="project-card">
+<h3>Flex & Grid</h3>
+<p>Demonstration of Flexbox and Grid in HTML using the technologies I'm learning.</p>
+      
+<div class="flex-grid">
+<ul>
+<li>HTML5</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Git & GitHub</li>
+<li>VS Code</li>
+<li>Responsive design</li>
+<li>Vercel</li>
+</ul>
+</div>
+</div>
+
+<div class="project-card" id="pro-second">
+<h3>DOM - Background Color Changer</h3>
+<p>Illustration of how JavaScript modifies elements in HTML using background color changer.</p>
+<div class="bg-color">
+<button onclick="changeColor()">Change Color</button>
+  <button onclick="resetColor()">Default</button>
+</div>
+</div>
+
+<div class="project-card pro-third">
+<h3>Click Counter</h3>
+<p>DOM manipulation using click counter.</p>
+<div id="display">0</div>
+<button class="plus" onclick="increase()">+</button>
+<button class="minus" onclick="decrease()">-</button>
+<button class="reset" onclick="resetCount()">Reset</button>
+</div>
+</div>
+</section>
+      
+<section id="contact">
+<h2>SAY Hello</h2>
+<h1>Get in Touch</h1>
+<form onsubmit="return validateForm(event)">
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="name" placeholder="e.g. Eminent"> <br><br>
+<label for="email">E-mail:</label> <br>
+<input type="text" id="email" name="email" placeholder="e.g. you2came@gmail.com"> <br><br>
+<label for="comment">Comment:</label> <br>
+    <textarea id="comment" name="comment" placeholder="e.g. It's nice been here." rows="7"></textarea><br><br>
+<button type="submit">Submit</button>
+  
+</form>
+</section>
+ 
+ <script>
+
+const colors = ["orange", "brown", "green"];
+let index = 0;
+
+function changeColor(){
+
+document.getElementById("pro-second").style.backgroundColor = colors[index];
+
+index++;
+
+if(index >= colors.length){
+index = 0;
+}
+}
+
+function resetColor(){
+document.getElementById("pro-second").style.backgroundColor = "";
+}
+
+
+let count = 0;
+function updateDisplay(){
+const display = document.getElementById("display");
+display.textContent = count;
+display.classList.add("pop");
+setTimeout(()=>{
+display.classList.remove("pop");
+},200);
+}
+
+function increase(){
+count++;
+updateDisplay();
+}
+
+function decrease(){
+count--;
+updateDisplay();
+}
+
+function resetCount(){
+count = 0;
+updateDisplay();
+}
+
+// Submission Response 
+function validateForm(event) {
+  event.preventDefault();
+  
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let comment = document.getElementById("comment").value;
+
+if (name === "") {
+    alert("Name is required");
+    return false;
+  }
+
+  if (email === "") {
+    alert("Email is required");
+    return false;
+  }
+  
+  if (comment.length < 10) {
+    alert("Comment must be at least 10 characters");
+    return false;
+  }
+
+  alert("Form submitted successfully");
+  return true;
+}
+  
+</script>
+    
+<footer>
+<p>Made by God's grace &copy; 2026 Eminent Tech. All rights reserved.</p>
+</footer>
+</body>
+</html>
+
+
+
+
+
+
+
