@@ -185,7 +185,6 @@ transform:translateY(-5px);
 
 
 .project-card h3{
-
 font-family:"DM Serif Display",serif;
 font-size:22px;
 margin-bottom:10px;
@@ -201,6 +200,111 @@ margin-bottom:20px;
 
 }
 
+/* Weather card */
+
+.weather-card{   
+background:#fff;
+border:1px solid #eaded3;
+border-radius:15px;
+padding:25px;
+min-height:260px;
+transition:0.3s;
+margin:20px auto;
+max-width: 420px;
+width: 100%;
+}
+
+
+.weather-card h3{
+font-family:"DM Serif Display",serif;
+font-size:22px;
+margin-bottom:10px;
+}
+
+.weather-card p{
+font-size:14px;
+color:#75685e;
+margin-bottom:20px;
+}
+
+#cityName {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+#country {
+  font-size: 14px;
+  color: #75685e;
+  margin-bottom: 12px;
+}
+
+#temp {
+  font-size: 48px;
+  font-weight: bold;
+  color: #d86b2d;
+  margin-bottom: 8px;
+}
+
+#description {
+  font-size: 16px;
+  color: #75685e;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+.search {
+  display: flex;
+  gap: 10px;
+}
+
+.search input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #eaded3;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search button {
+border:none;
+background:#d86b2d;
+color:white;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+margin:5px;
+}
+
+#loadingMsg {
+  color: #d86b2d;
+  display: none;
+}
+
+#errorMsg {
+  color: Red;
+  display: none;
+}
+
+#weatherResult {
+  display: none;
+}
+
+#moreinfo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+#moreinfo-grid p {
+  background: #f5ede4;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  color: #75685e;
+}
 
 
 /* Technologies list */

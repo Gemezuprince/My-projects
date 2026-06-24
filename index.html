@@ -75,6 +75,7 @@
 <div class="project-card" id="pro-second">
 <h3>DOM - Background Color Changer</h3>
 <p>Illustration of how JavaScript modifies elements in HTML using background color changer.</p>
+  
 <div class="bg-color">
 <button onclick="changeColor()">Change Color</button>
   <button onclick="resetColor()">Default</button>
@@ -84,12 +85,43 @@
 <div class="project-card pro-third">
 <h3>Click Counter</h3>
 <p>DOM manipulation using click counter.</p>
+  
 <div id="display">0</div>
 <button class="plus" onclick="increase()">+</button>
 <button class="minus" onclick="decrease()">-</button>
 <button class="reset" onclick="resetCount()">Reset</button>
 </div>
 </div>
+
+  
+  <div class="weather-card">
+    <h3>Weather App</h3>
+    <p>Display of current weather condition of your choice city</p>
+
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter your city">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <p id="loadingMsg">Fetching data...</p>
+    <p id="errorMsg"></p>
+
+    <div id="weatherResult">
+      <img src="" alt="weather icon" id="weatherIcon">
+      <p id="cityName"></p>
+      <p id="country"></p>
+      <p id="temp"></p>
+      <p id="description"></p>
+
+      <div id="moreinfo-grid">
+        <p id="feelsLike">Feels like</p>
+        <p id="humidity">Humidity</p>
+        <p id="wind">Wind speed</p>
+        <p id="visibility">Visibility</p>
+      </div>
+    </div>
+
+  </div>
 </section>
       
 <section id="contact">
@@ -97,91 +129,19 @@
 <h1>Get in Touch</h1>
 <form onsubmit="return validateForm(event)">
 <label for="name">Name:</label><br>
-<input type="text" id="name" name="name" placeholder="e.g. Eminent"> <br><br>
+<input type="text" id="name" name="name" placeholder="John Kish"> <br><br>
 <label for="email">E-mail:</label> <br>
-<input type="text" id="email" name="email" placeholder="e.g. you2came@gmail.com"> <br><br>
+<input type="text" id="email" name="email" placeholder="you2came@gmail.com"> <br><br>
 <label for="comment">Comment:</label> <br>
-    <textarea id="comment" name="comment" placeholder="e.g. It's nice been here." rows="7"></textarea><br><br>
+    <textarea id="comment" name="comment" placeholder="It's nice been here." rows="7"></textarea><br><br>
 <button type="submit">Submit</button>
   
 </form>
 </section>
- 
- <script>
-
-const colors = ["orange", "brown", "green"];
-let index = 0;
-
-function changeColor(){
-
-document.getElementById("pro-second").style.backgroundColor = colors[index];
-
-index++;
-
-if(index >= colors.length){
-index = 0;
-}
-}
-
-function resetColor(){
-document.getElementById("pro-second").style.backgroundColor = "";
-}
-
-
-let count = 0;
-function updateDisplay(){
-const display = document.getElementById("display");
-display.textContent = count;
-display.classList.add("pop");
-setTimeout(()=>{
-display.classList.remove("pop");
-},200);
-}
-
-function increase(){
-count++;
-updateDisplay();
-}
-
-function decrease(){
-count--;
-updateDisplay();
-}
-
-function resetCount(){
-count = 0;
-updateDisplay();
-}
-
-// Submission Response 
-function validateForm(event) {
-  event.preventDefault();
   
-  let name = document.getElementById("name").value;
-  let email = document.getElementById("email").value;
-  let comment = document.getElementById("comment").value;
-
-if (name === "") {
-    alert("Name is required");
-    return false;
-  }
-
-  if (email === "") {
-    alert("Email is required");
-    return false;
-  }
+<script src="index.js"></script>
+<script src="config.js"></script>
   
-  if (comment.length < 10) {
-    alert("Comment must be at least 10 characters");
-    return false;
-  }
-
-  alert("Form submitted successfully");
-  return true;
-}
-  
-</script>
-    
 <footer>
 <p>Made by God's grace &copy; 2026 Eminent Tech. All rights reserved.</p>
 </footer>
